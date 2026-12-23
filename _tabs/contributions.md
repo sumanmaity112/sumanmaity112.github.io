@@ -4,11 +4,25 @@ icon: fas fa-code-branch
 order: 4
 ---
 
-## Open Source Contributions
+## Projects & Contributions
 
-Here are some of the open-source projects I’ve contributed to:
+Here are some projects I’ve built or contributed to, including open-source and commercial work:
 
 <div id="post-list" class="flex-grow-1 px-xl-1">
+  <article class="card-wrapper card">
+    <a href="https://cortex.helloneubasics.com/" target="_blank" class="post-preview row g-0 flex-md-row-reverse">
+      <div class="col-md-12">
+        <div class="card-body">
+          <h1 class="card-title my-2 mt-md-0">Cortex</h1>
+          <div class="card-text content mt-0 mb-3">
+            <p><strong>Role:</strong> Creator</p>
+            <p><strong>Description:</strong> A self-hosted, encrypted knowledge vault that lets Claude, Cursor, and Cline query your documents over the Model Context Protocol.</p>
+          </div>
+        </div>
+      </div>
+    </a>
+  </article>
+
   <article class="card-wrapper card">
     <a href="https://github.com/otto-de/gitactionboard" target="_blank" class="post-preview row g-0 flex-md-row-reverse">
       <div class="col-md-12">
